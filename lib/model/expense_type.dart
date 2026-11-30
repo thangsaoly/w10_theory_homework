@@ -1,0 +1,1 @@
+enum ExpenseType { FOOD, TRAVEL, LEISURE, WORK }
